@@ -1,0 +1,67 @@
+/* Base layout similar to class examples */
+html, body { margin: 0; padding: 0; font: normal 16px Arial, sans-serif; color: #222; background: #f7f9fb; }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 20px; }
+
+/* Header and simple nav */
+.site-header { background: #ffffff; border-bottom: 1px solid #ddd; }
+.nav { display: flex; align-items: center; justify-content: space-between; }
+.brand { font-weight: bold; color: #222; text-decoration: none; }
+.menu a { color: #1f4b57; text-decoration: none; margin-left: 16px; }
+.menu a[aria-current="page"] { font-weight: bold; }
+.menu a:hover, .menu a:focus { text-decoration: underline; outline: none; }
+
+/* Hero and content */
+.hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: center; }
+.hero-text h1 { font-size: 36px; margin: 0 0 8px; }
+.hero-text p { line-height: 1.7; }
+.button { display: inline-block; background: #417a82; color: #fff; padding: 10px 14px; border-radius: 4px; text-decoration: none; font-weight: bold; }
+.button:hover, .button:focus { filter: brightness(1.05); }
+
+.content h2 { font-size: 28px; margin: 0 0 10px; }
+.content h3 { font-size: 20px; margin-top: 20px; }
+.content ul { padding-left: 20px; }
+.content li { margin: 6px 0; }
+.muted { color: #666; font-size: 14px; }
+
+/* Contact card */
+.contact { margin-top: 24px; background: #ffffff; border: 1px solid #ddd; border-radius: 6px; padding: 16px; }
+.contact-list { list-style: none; padding: 0; margin: 0; }
+.contact-list li { margin: 6px 0; }
+.contact-list a { color: #1f4b57; }
+
+/* Footer */
+.site-footer { background: #ffffff; border-top: 1px solid #ddd; margin-top: 20px; }
+.site-footer p { margin: 0; padding: 16px 0; color: #555; }
+
+/* Mobile */
+@media (max-width: 800px) {
+.hero { grid-template-columns: 1fr; }
+}
+
+/* Class table styles from example */
+.got {
+border: solid 1px black;
+border-collapse: collapse;
+border-spacing: 0;
+font: normal 13px Arial, sans-serif;
+}
+.got thead th {
+background-color: #417a82;
+border: solid 1px black;
+color: white;
+padding: 10px;
+text-align: left;
+}
+.got tbody td {
+border: solid 1px black;
+color: #333;
+padding: 10px;
+}
+
+/* Small enhancements that match the look */
+.got tbody tr:nth-child(even) { background: #f0f6f7; }
+.got tbody tr:hover { background: #e7f1f2; }
+
+/* Optional wrapper for horizontal scroll on small screens */
+.table-wrap { overflow-x: auto; background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 6px; }

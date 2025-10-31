@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Welcome to My Website</title>
+<link rel="stylesheet" href="style.css" />
+<meta name="description" content="Personal site for class using simple HTML, CSS, and GitHub Pages" />
+</head>
+<body>
+<header class="site-header">
+<div class="wrap nav">
+<a class="brand" href="index.html">My Site</a>
+<nav class="menu">
+<a href="index.html" aria-current="page">Home</a>
+<a href="interests.html">Interests</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<section class="hero">
+<div class="hero-text">
+<h1>Welcome to My Website</h1>
+<p>
+Hi, my name is Mahitha. I am a student who enjoys building clear and helpful projects. I study Data Science and Business Administration, and I like turning messy information into something that is easy to read and use. This website is a small place to introduce who I am and what I care about for this class assignment. I kept the style simple and close to our class examples so the pages feel familiar. You will see a short menu at the top, a clean layout, and readable text. I used a light color palette and standard fonts so the site loads quickly and works well on many devices. I also added a few small CSS touches like spacing and link styles, since details like that make a basic page feel more complete without becoming distracting.
+</p>
+<p>
+Outside of classes I enjoy dance, wellness, and simple design. I like projects that help people do everyday tasks a little faster. In recent months I have built small tools that connect spreadsheets with code to check data and write clear results. I learn best by building and then improving the work step by step. If you want to know more about what interests me, visit the Interests page. I wrote about why I enjoy clean structure, how I think about layout, and how habits from dance shape the way I approach timing in code. Thank you for visiting and I hope you find the pages clear and easy to follow.
+</p>
+<a class="button" href="interests.html">Go to Interests</a>
+</div>
+<figure class="hero-media">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Laptop and notebook on a desk" />
+<figcaption class="muted"> </figcaption>
+</figure>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>
+You can reach me by email or find me on social media. I check messages during weekdays.
+</p>
+<ul class="contact-list">
+<li>Email: <a href="mailto:mahitha@gmail.com">mahitha@gmail.com</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/mahitha-gudipaty" target="_blank" rel="noopener">linkedin.com/in/mahitha-gudipaty</a></li>
+</ul>
+</section>
+
+<!-- table -->
+<section class="demo">
+  <h2>Recent Projects</h2>
+  <div class="table-wrap">
+    <table class="got">
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Focus</th>
+          <th>Tools</th>
+          <th>Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Validation Workbook</td>
+          <td>Automate checks between Yardi reports and cube data</td>
+          <td>Python, Excel, VBA</td>
+          <td>Cut manual review time and produced clear pass or fail flags</td>
+        </tr>
+        <tr>
+          <td>Availability Parser</td>
+          <td>Extract and align availability counts by property</td>
+          <td>Python, Pandas</td>
+          <td>Wrote results into a single sheet with simple status messages</td>
+        </tr>
+        <tr>
+          <td>Market Rents QA</td>
+          <td>Compare rent metrics and surface differences</td>
+          <td>Python, Azure OpenAI</td>
+          <td>Flagged mismatches and added a summary row for quick review</td>
+        </tr>
+        <tr>
+          <td>Portfolio Dashboard</td>
+          <td>Show key metrics in one place for weekly check ins</td>
+          <td>Excel, Pivot Tables</td>
+          <td>Improved meeting prep and reduced copy paste work</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">See more details on the <a href="interests.html">Interests</a> page.</p>
+</section>
